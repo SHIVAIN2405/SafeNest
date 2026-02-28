@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SafeNest</string>
+    <string name="accessibility_service_description">SafeNest monitors chat apps to detect risky conversations and protect children from online dangers.</string>
+    <string name="usage_monitor_notification_channel">SafeNest Monitoring</string>
+    <string name="usage_monitor_notification_title">SafeNest is monitoring app usage</string>
+    <string name="usage_monitor_notification_text">Child safety monitoring is active</string>
+</resources>
