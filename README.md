@@ -22,13 +22,6 @@ https://developer.android.com/studio
 
 Open Command Prompt or Git Bash and run:
 
-```bash
-git clone https://github.com/YOUR_USERNAME/SafeNest_Fixed.git
-cd SafeNest_Fixed
-```
-
-Or:
-
 1. Go to our GitHub repository.
 2. Click the **Code** button.
 3. Download ZIP and extract it.
